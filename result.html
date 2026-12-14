@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Result | SATPrep</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="Result">
+  <main id="app"><div class="app-shell"><nav class="top-nav"><div class="brand" style="gap:10px"><div class="brand-mark">S</div><div class="brand-name">SAT<span>Prep</span></div></div><div class="nav-links"><a class="nav-link" href="dashboard.html">Dashboard</a><a class="nav-link" href="subjects.html">Subjects</a><a class="nav-link" href="flashcards.html">Flashcards</a><a class="nav-link active" href="quizzes.html">Quizzes</a><a class="nav-link" href="saved.html">Saved</a><a class="nav-link" href="statistics.html">Statistics</a><a class="nav-link admin-link" href="admin.html">Admin</a></div><div class="nav-actions"><div class="avatar">AS</div><button class="logout" id="logout">Logout</button></div></nav>
+    <main class="content result-content"><section class="score-hero"><div class="score-ring" id="score-ring"><div><strong id="score-percent">25%</strong><span>Score</span></div></div><div><p class="eyebrow">Quiz complete</p><h1 id="result-heading">Keep practicing!</h1><p id="result-summary">You answered 1 of 4 questions correctly.</p></div></section><section class="result-stats"><div><span>Accuracy</span><strong id="accuracy">25%</strong></div><div><span>Total time</span><strong>09:42</strong></div><div><span>Correct</span><strong id="correct-count">1/4</strong></div></section><section class="review-section"><h2>Review answers</h2><div id="review-answers"><article class="review-row"><span class="review-mark correct">✓</span><div><h3>If 3x + 5 = 20, what is the value of x?</h3><p>Subtract 5 from both sides to get 3x = 15, then divide by 3.</p></div></article></div></section><div class="result-actions"><button class="outline-button" id="retake">Retake quiz</button><button class="got-button" id="review-cards">Review related flashcards</button></div></main>
+  </div></main>
+  <script src="app.js"></script>
+</body>
+</html>

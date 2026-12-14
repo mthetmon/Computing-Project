@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | SATPrep</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="Admin">
+  <main id="app">
+    <div class="app-shell">
+        <nav class="top-nav">
+            <div class="brand" style="gap:10px">
+                <div class="brand-mark">S</div>
+                <div class="brand-name">SAT<span>Prep</span></div>
+            </div>
+            <div class="nav-links">
+                <a class="nav-link" href="dashboard.html">Dashboard</a>
+                <a class="nav-link" href="subjects.html">Subjects</a>
+                <a class="nav-link" href="flashcards.html">Flashcards</a>
+                <a class="nav-link" href="quizzes.html">Quizzes</a>
+                <a class="nav-link" href="saved.html">Saved</a>
+                <a class="nav-link" href="statistics.html">Statistics</a>
+                <a class="nav-link active admin-link" href="admin.html">Admin</a>
+            </div>
+            <div class="nav-actions">
+                <div class="avatar">AD</div>
+                <button class="logout" id="logout">Logout</button>
+            </div>
+        </nav>
+    <main class="content">
+        <header class="page-header">
+            <div>
+                <p class="eyebrow">Administration</p>
+                <h1>Content Management</h1>
+            </div>
+            <button class="got-button" id="add-content">+ Add new</button>
+        </header>
+        <div class="admin-tabs">
+            <button class="active">Overview</button>
+            <button>Subjects</button>
+            <button>Flashcards</button>
+            <button>Quizzes</button>
+            <button>Users</button>
+        </div>
+        <section class="stats-grid">
+            <article class="kpi">
+                <div class="kpi-label">Students</div>
+                <div class="kpi-value">1,284</div>
+            </article>
+            <article class="kpi">
+                <div class="kpi-label">Flashcards</div>
+                <div class="kpi-value">224</div>
+            </article>
+            <article class="kpi">
+                <div class="kpi-label">Quizzes</div>
+                <div class="kpi-value">26</div>
+            </article>
+        </section>
+            <section class="admin-table">
+                <div class="table-head">
+                    <span>Content</span><span>Subject</span><span>Status</span><span>Actions</span>
+                </div>
+                <div class="table-row">
+                    <b>Linear Equations</b><span>SAT Math</span><span class="status published">Published</span>
+                    <div>
+                        <button>Edit</button>
+                        <button>•••</button>
+                    </div>
+                </div>
+                <div class="table-row"><b>Vocabulary in Context</b><span>Reading &amp; Writing</span><span class="status draft">Draft</span>
+                    <div>
+                        <button>Edit</button>
+                        <button>•••</button>
+                    </div>
+                </div>
+                <div class="table-row">
+                    <b>Algebra Fundamentals</b>
+                    <span>SAT Math</span>
+                    <span class="status published">Published</span>
+                    <div>
+                        <button>Edit</button>
+                        <button>•••</button>
+                    </div>
+                </div>
+                <div class="table-row">
+                    <b>Evidence Analysis</b>
+                    <span>Reading &amp; Writing</span>
+                    <span class="status published">Published</span>
+                    <div>
+                        <button>Edit</button>
+                        <button>•••</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

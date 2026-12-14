@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SATPrep - SAT Revision Learning System</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+</head>
+<body data-page="Login">
+  <main id="app">
+    <section class="login-page">
+      <div class="login-card">
+        <div class="brand">
+            <div class="brand-mark">S</div>
+            <div class="brand-name">SAT<span>Prep</span>
+            </div>
+        </div>
+        <h1>Welcome back</h1>
+        <p class="login-subtitle">Sign in to continue your revision</p>
+        <form id="login-form">
+          <div class="field"><label for="email">Email address</label><input id="email" type="email" placeholder="you@example.com" required></div>
+          <div class="field"><label for="password">Password</label><input id="password" type="password" placeholder="••••••••" minlength="6" required></div>
+          <button class="sign-in" type="submit">Sign in</button>
+        </form>
+        <div class="demo"><strong>Demo credentials</strong><div>Student: any email + password (6+ chars)</div><div style="margin-top:8px">Admin: <code>admin@satprep.com</code> / <code>admin123</code></div></div>
+        <p class="create-link">New student? <a href="register.html" id="create-account">Create an account</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

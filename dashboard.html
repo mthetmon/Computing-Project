@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | SATPrep</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="Dashboard">
+  <main id="app">
+    <div class="app-shell">
+      <nav class="top-nav">
+        <div class="brand" style="gap:10px">
+            <div class="brand-mark">S</div>
+            <div class="brand-name">SAT<span>Prep</span>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a class="nav-link active" href="dashboard.html">Dashboard</a>
+            <a class="nav-link" href="subjects.html">Subjects</a>
+            <a class="nav-link" href="flashcards.html">Flashcards</a>
+            <a class="nav-link" href="quizzes.html">Quizzes</a>
+            <a class="nav-link" href="saved.html">Saved</a>
+            <a class="nav-link" href="statistics.html">Statistics</a>
+            <a class="nav-link admin-link" href="admin.html">Admin</a>
+        </div>
+        <div class="nav-actions">
+            <div class="avatar">AS</div>
+            <button class="logout" id="logout">Logout</button>
+        </div>
+      </nav>
+      <main class="content">
+        <header class="greeting"><p>Good morning,</p><h1 id="account-name">Alex Smith 👋</h1></header>
+        <section class="kpis">
+            <article class="kpi">
+                <div class="kpi-label">Study Hours</div>
+                <div class="kpi-value">12.5h</div>
+                <div class="kpi-caption">This week</div>
+            </article>
+            <article class="kpi">
+                <div class="kpi-label">Quizzes Done</div>
+                <div class="kpi-value">24</div>
+                <div class="kpi-caption">All time</div>
+            </article>
+            <article class="kpi">
+                <div class="kpi-label">Avg. Score</div>
+                <div class="kpi-value">76%</div>
+                <div class="kpi-caption">Last 7 days</div>
+            </article>
+            <article class="kpi">
+                <div class="kpi-label">Cards Reviewed</div>
+                <div class="kpi-value">148</div>
+                <div class="kpi-caption">This month</div>
+            </article>
+        </section>
+        <section class="dashboard-grid">
+            <article class="panel">
+                <h2>Weekly Study Hours</h2>
+                <div class="chart">
+                    <div class="bar-group">
+                        <div class="bar-time">1.5h</div>
+                        <div class="bar-track">
+                            <div class="bar" style="height:58px">
+
+                            </div>
+                        </div>
+                        <div class="bar-day">Mon</div>
+                    </div>
+                    <div class="bar-group">
+                        <div class="bar-time">2h</div>
+                        <div class="bar-track">
+                            <div class="bar" style="height:82px">
+
+                            </div>
+                        </div>
+                        <div class="bar-day">Tue</div>
+                    </div>
+                    <div class="bar-group">
+                        <div class="bar-time">0.5h</div>
+                        <div class="bar-track">
+                            <div class="bar" style="height:28px">
+
+                            </div>
+                        </div>
+                        <div class="bar-day">Wed</div>
+                    </div>
+                    <div class="bar-group">
+                        <div class="bar-time">2.5h</div>
+                        <div class="bar-track">
+                            <div class="bar" style="height:108px">
+
+                            </div>
+                        </div>
+                        <div class="bar-day">Thu</div>
+                    </div>
+                    <div class="bar-group">
+                        <div class="bar-time">1h</div>
+                        <div class="bar-track">
+                            <div class="bar" style="height:48px">
+
+                            </div>
+                        </div>
+                        <div class="bar-day">Fri</div>
+                    </div>
+                    <div class="bar-group">
+                        <div class="bar-time">3h</div>
+                        <div class = "bar-track" >
+                            <div class = "bar" style = "height:142px" ></div >
+                        </div >
+                        <div class = "bar-day" > Sat </div>
+                    </div >
+                    <div	class("bar-group") >
+                        <div	class("bar-time") > 1.5h </div >
+                        <div	class("bar-track") >
+                            <div	class("bar") style = "height:58px" >
+                            </div >
+                        </div >
+                        <div class = "bar-day" > Sun </div>
+                    </div >
+                </div >
+            </article >
+        </section >
+      </main>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

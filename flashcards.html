@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flashcards | SATPrep</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="Flashcards">
+  <main id="app"><div class="app-shell"><nav class="top-nav"><div class="brand" style="gap:10px"><div class="brand-mark">S</div><div class="brand-name">SAT<span>Prep</span></div></div><div class="nav-links"><a class="nav-link" href="dashboard.html">Dashboard</a><a class="nav-link" href="subjects.html">Subjects</a><a class="nav-link active" href="flashcards.html">Flashcards</a><a class="nav-link" href="quizzes.html">Quizzes</a><a class="nav-link" href="saved.html">Saved</a><a class="nav-link" href="statistics.html">Statistics</a><a class="nav-link admin-link" href="admin.html">Admin</a></div><div class="nav-actions"><div class="avatar">AS</div><button class="logout" id="logout">Logout</button></div></nav>
+    <main class="content">
+        <header class="page-header">
+            <div>
+                <p class="eyebrow">SAT Math / Algebra</p>
+                <h1>Flashcard Study</h1>
+            </div>
+            <span class="progress-label" id="flashcard-progress">1 of 4 cards</span>
+        </header>
+        <section class="study-layout">
+            <button class="study-arrow" id="previous-card" aria-label="Previous card">‹</button>
+            <article class="flashcard" id="flashcard">
+                <div class="flashcard-face">
+                    <span class="card-label" id="card-label">Question</span>
+                    <h2 id="card-text">What does “slope” measure?</h2><p id="card-hint">Tap card to flip</p>
+                </div>
+            </article>
+            <button class="study-arrow" id="next-card" aria-label="Next card">›</button>
+        </section>
+        <div class="study-progress">
+            <i id="flashcard-progress-bar" style="width:25%"></i>
+        </div>
+        <div class="study-actions">
+            <button class="outline-button" id="save-card">Save card</button>
+            <button class="still-button" id="still-learning">Still Learning</button>
+            <button class="got-button" id="got-it">Got It</button>
+        </div>
+    </main>
+  </div></main>
+  <script src="app.js"></script>
+</body>
+</html>
